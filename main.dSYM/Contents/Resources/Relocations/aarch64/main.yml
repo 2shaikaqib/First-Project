@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/aqibshaik/Documents/VS Projects/First Project/main'
+relocations:     []
+...
